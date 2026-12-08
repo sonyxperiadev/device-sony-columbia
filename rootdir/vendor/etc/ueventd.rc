@@ -208,7 +208,7 @@ subsystem mem_buf_vm
 /dev/msm_npu             0644   system     system
 
 # Fingerprint sensor  device
-/dev/fingerprint         0664 system input
+/dev/esfp0               0664 system input
 
 # Framebuffer for Dynamic Resolution Switch
 /sys/devices/virtual/graphics/fb0 mode        0664 system graphics
