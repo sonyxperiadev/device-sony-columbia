@@ -162,10 +162,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     vendor.qti.camera.provider@2.7-service_64.rc
 
-# HVDCP init
-PRODUCT_PACKAGES += \
-    hvdcp_opti.rc
-
 PRODUCT_VENDOR_PROPERTIES += \
     ro.crypto.dm_default_key.options_format.version=2 \
     ro.crypto.volume.metadata.method=dm-default-key
