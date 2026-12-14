@@ -63,9 +63,6 @@ BOARD_HAVE_BLUETOOTH_QCOM := true
 TARGET_USE_QTI_BT_STACK := true
 WCNSS_FILTER_USES_SIBS := true
 
-# NFC
-NXP_CHIP_FW_TYPE := PN557
-
 # Audioreach
 AUDIO_FEATURE_ENABLED_DYNAMIC_LOG := true
 
@@ -168,6 +165,10 @@ PRODUCT_VENDOR_PROPERTIES += \
 
 DEVICE_MANIFEST_FILE += \
     $(PLATFORM_COMMON_PATH)/vintf/android.hardware.security.keymint-service-qti.xml
+
+# NFC Firmware
+PRODUCT_PACKAGES += \
+    libsn220u_fw
 
 # Sensors init
 PRODUCT_PACKAGES += \

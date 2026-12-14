@@ -175,7 +175,7 @@ subsystem mem_buf_vm
 /dev/ttyMSM0                                0660 bluetooth bluetooth
 
 # NFC
-/dev/pn553                                                      0660 nfc nfc
+/dev/nq-nci                                 0660 nfc nfc
 
 # LED class devices
 /sys/class/leds/red      delay_on     0644    system    system
