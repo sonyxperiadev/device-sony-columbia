@@ -66,6 +66,9 @@ WCNSS_FILTER_USES_SIBS := true
 # Audioreach
 AUDIO_FEATURE_ENABLED_DYNAMIC_LOG := true
 
+# Audio Awinic calibration and speaker protection
+$(call soong_config_set,pal,awinic_cal,true)
+
 # Display
 TARGET_RECOVERY_PIXEL_FORMAT := BGRA_8888
 # Inject DPU830 support into libdisplayqos
