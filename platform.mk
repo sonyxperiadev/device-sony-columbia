@@ -81,9 +81,6 @@ $(call soong_config_set,sony_fingerprint,tz_firmware_path,/vendor/firmware_mnt/i
 TARGET_USES_QTI_CAMERA := true
 QTI_CAMERA_PROVIDER_SERVICE := 2.7
 
-# Lights HAL: Backlight
-TARGET_USES_SDE := true
-
 # Platform has been launched on Android 14 (API level 34)
 PRODUCT_SHIPPING_API_LEVEL := 34
 
