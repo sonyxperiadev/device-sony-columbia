@@ -303,7 +303,7 @@ PRODUCT_VENDOR_PROPERTIES += \
 
 # USB controller setup
 PRODUCT_VENDOR_PROPERTIES += \
-    ro.boot.usb.dwc3=a600000.ssusb \
+    ro.vendor.usb.dwc3=a600000.ssusb \
     vendor.usb.controller=a600000.dwc3
 
 # WiFi MAC address path
