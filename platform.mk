@@ -356,7 +356,8 @@ PRODUCT_VENDOR_PROPERTIES += \
     vendor.display.enable_latch_media_content=1 \
     vendor.display.enable_inline_writeback=1 \
     vendor.display.timed_render_enable=1 \
-    vendor.gralloc.hw_supports_ubwcp=0
+    vendor.gralloc.hw_supports_ubwcp=0 \
+    vendor.display.disable_hw_solid_fill=1
 
 # Display - HDR/WCG
 PRODUCT_VENDOR_PROPERTIES += \
