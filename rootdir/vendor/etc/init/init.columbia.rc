@@ -16,6 +16,10 @@ on post-fs
     rm /persist/bluetooth/.bt_nv.bin
     rmdir /persist/bluetooth
 
+    # Awinic smart PA: PAL reads and writes the Re calibration as audioserver
+    chown audioserver audio /mnt/vendor/persist/factory/audio/aw_cali.bin
+    chmod 0660 /mnt/vendor/persist/factory/audio/aw_cali.bin
+
 on init
     # Boot time fs tune
     write /sys/block/sda/queue/iostats 0
