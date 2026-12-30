@@ -153,7 +153,6 @@ PRODUCT_PACKAGES += \
 
 # Platform specific init
 PRODUCT_PACKAGES += \
-    tad.rc \
     init.columbia \
     init.columbia.pwr \
     ueventd
