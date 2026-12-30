@@ -84,6 +84,12 @@ QTI_CAMERA_PROVIDER_SERVICE := 2.7
 # Platform has been launched on Android 14 (API level 34)
 PRODUCT_SHIPPING_API_LEVEL := 34
 
+# Init
+PRODUCT_COPY_FILES += \
+    $(SONY_ROOT)/vendor/etc/init/init.columbia.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.columbia.rc \
+    $(SONY_ROOT)/vendor/etc/init/init.columbia.pwr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.columbia.pwr.rc \
+    $(SONY_ROOT)/vendor/etc/ueventd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/ueventd.rc
+
 # Device Specific Permissions
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.sensor.gyroscope.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.gyroscope.xml \
@@ -151,11 +157,10 @@ PRODUCT_PACKAGES += \
     FrameworkOverlayColumbia \
     SettingsOverlayColumbia
 
-# Platform specific init
+# fstab
 PRODUCT_PACKAGES += \
-    init.columbia \
-    init.columbia.pwr \
-    ueventd
+    fstab.columbia \
+    fstab.columbia.vendor_ramdisk
 
 # Camera
 PRODUCT_PACKAGES += \
