@@ -1,0 +1,33 @@
+soong_config_module_type_import {
+    from: "device/sony/common/rootdir/Android.bp",
+    module_types: [
+        "sony_device_prebuilt_etc",
+        "sony_device_prebuilt",
+    ],
+}
+
+// fstab
+
+sony_device_prebuilt_etc {
+    name: "fstab.columbia",
+    src: "vendor/etc/fstab.columbia",
+    vendor: true,
+    soong_config_variables: {
+        target_device: {
+            filename: "fstab.%s",
+        },
+    },
+}
+
+// First stage mount (vendor_boot ramdisk: first_stage_ramdisk/)
+sony_device_prebuilt {
+    name: "fstab.columbia.vendor_ramdisk",
+    src: "vendor/etc/fstab.columbia",
+    relative_install_path: "first_stage_ramdisk",
+    vendor_ramdisk: true,
+    soong_config_variables: {
+        target_device: {
+            filename: "fstab.%s",
+        },
+    },
+}
